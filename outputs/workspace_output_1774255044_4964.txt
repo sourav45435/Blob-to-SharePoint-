@@ -1,0 +1,4 @@
+Reference `..\BlobToSharePointMigrator.Core\BlobToSharePointMigrator.Core.csproj` added to the project.
+Reference `..\BlobToSharePointMigrator.Core\BlobToSharePointMigrator.Core.csproj` added to the project.
+Reference `..\BlobToSharePointMigrator.Infrastructure\BlobToSharePointMigrator.Infrastructure.csproj` added to the project.
+Project references added

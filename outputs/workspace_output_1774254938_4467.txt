@@ -1,0 +1,1 @@
+bash: line 4: dotnet: command not found

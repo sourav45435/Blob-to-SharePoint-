@@ -1,0 +1,94 @@
+  Determining projects to restore...
+  Writing /tmp/tmpXQEwCj.tmp
+info : X.509 certificate chain validation will use the fallback certificate bundle at '/usr/share/dotnet/sdk/8.0.419/trustedroots/codesignctl.pem'.
+info : X.509 certificate chain validation will use the fallback certificate bundle at '/usr/share/dotnet/sdk/8.0.419/trustedroots/timestampctl.pem'.
+info : Adding PackageReference for package 'Microsoft.Extensions.Logging.Abstractions' into project 'src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/index.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/index.json 267ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/page/1.0.0-rc1-final/3.1.23.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/page/1.0.0-rc1-final/3.1.23.json 92ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/page/3.1.24/9.0.0-preview.4.24266.19.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/page/3.1.24/9.0.0-preview.4.24266.19.json 65ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/page/9.0.0-preview.5.24306.7/11.0.0-preview.2.26159.112.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.logging.abstractions/page/9.0.0-preview.5.24306.7/11.0.0-preview.2.26159.112.json 63ms
+info : Restoring packages for /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj...
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/10.0.5/microsoft.extensions.logging.abstractions.10.0.5.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/10.0.5/microsoft.extensions.logging.abstractions.10.0.5.nupkg 125ms
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection.abstractions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.diagnostics.diagnosticsource/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection.abstractions/10.0.5/microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.diagnostics.diagnosticsource/index.json 70ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.diagnostics.diagnosticsource/10.0.5/system.diagnostics.diagnosticsource.10.0.5.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection.abstractions/10.0.5/microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg 73ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.diagnostics.diagnosticsource/10.0.5/system.diagnostics.diagnosticsource.10.0.5.nupkg 15ms
+info : Installed Microsoft.Extensions.DependencyInjection.Abstractions 10.0.5 from https://api.nuget.org/v3/index.json to /root/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.5 with content hash iVMtq9eRvzyhx8949EGT0OCYJfXi737SbRVzWXE5GrOgGj5AaZ9eUuxA/BSUfmOMALKn/g8KfFaNQw0eiB3lyA==.
+info : Installed System.Diagnostics.DiagnosticSource 10.0.5 from https://api.nuget.org/v3/index.json to /root/.nuget/packages/system.diagnostics.diagnosticsource/10.0.5 with content hash CCbzHQ26L3jskdwHh+4bxxW84lUMIrAAmeSlpO69AlrQV0DKbj1/I+feLaLSuZeqXPr9UlSy0OcgZoXOk2a6/g==.
+info : Installed Microsoft.Extensions.Logging.Abstractions 10.0.5 from https://api.nuget.org/v3/index.json to /root/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.5 with content hash 9HOdqlDtPptVcmKAjsQ/Nr5Rxfq6FMYLdhvZh1lVmeKR738qeYecQD7+ldooXf+u2KzzR1kafSphWngIM3C6ug==.
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.03.21.05.47.09/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.03.21.05.47.09/2026.03.22.17.47.12/vulnerability.update.json
+info : Package 'Microsoft.Extensions.Logging.Abstractions' is compatible with all the specified frameworks in project 'src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info : PackageReference for package 'Microsoft.Extensions.Logging.Abstractions' version '10.0.5' added to file '/workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info : Generating MSBuild file /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/obj/BlobToSharePointMigrator.Core.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/obj/project.assets.json
+log  : Restored /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj (in 642 ms).
+  Determining projects to restore...
+  Writing /tmp/tmp9EaBq5.tmp
+info : X.509 certificate chain validation will use the fallback certificate bundle at '/usr/share/dotnet/sdk/8.0.419/trustedroots/codesignctl.pem'.
+info : X.509 certificate chain validation will use the fallback certificate bundle at '/usr/share/dotnet/sdk/8.0.419/trustedroots/timestampctl.pem'.
+info : Adding PackageReference for package 'Microsoft.Extensions.Options' into project 'src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/index.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/index.json 269ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/page/0.0.1-alpha/3.1.23.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/page/0.0.1-alpha/3.1.23.json 67ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/page/3.1.24/9.0.0-rc.1.24431.7.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/page/3.1.24/9.0.0-rc.1.24431.7.json 76ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/page/9.0.0-rc.2.24473.5/11.0.0-preview.2.26159.112.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/microsoft.extensions.options/page/9.0.0-rc.2.24473.5/11.0.0-preview.2.26159.112.json 67ms
+info : Restoring packages for /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj...
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/10.0.5/microsoft.extensions.options.10.0.5.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/10.0.5/microsoft.extensions.options.10.0.5.nupkg 73ms
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/10.0.5/microsoft.extensions.primitives.10.0.5.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/10.0.5/microsoft.extensions.primitives.10.0.5.nupkg 15ms
+info : Installed Microsoft.Extensions.Primitives 10.0.5 from https://api.nuget.org/v3/index.json to /root/.nuget/packages/microsoft.extensions.primitives/10.0.5 with content hash /HUHJ0tw/LQvD0DZrz50eQy/3z7PfX7WWEaXnjKTV9/TNdcgFlNTZGo49QhS7PTmhDqMyHRMqAXSBxLh0vso4g==.
+info : Installed Microsoft.Extensions.Options 10.0.5 from https://api.nuget.org/v3/index.json to /root/.nuget/packages/microsoft.extensions.options/10.0.5 with content hash MDaQMdUplw0AIRhWWmbLA7yQEXaLIHb+9CTroTiNS8OlI0LMXS4LCxtopqauiqGCWlRgJ+xyraVD8t6veRAFbw==.
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.03.21.05.47.09/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.03.21.05.47.09/2026.03.22.17.47.12/vulnerability.update.json
+info : Package 'Microsoft.Extensions.Options' is compatible with all the specified frameworks in project 'src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info : PackageReference for package 'Microsoft.Extensions.Options' version '10.0.5' added to file '/workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info : Generating MSBuild file /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/obj/BlobToSharePointMigrator.Core.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/obj/project.assets.json
+log  : Restored /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj (in 421 ms).
+  Determining projects to restore...
+  Writing /tmp/tmpV0H6oY.tmp
+info : X.509 certificate chain validation will use the fallback certificate bundle at '/usr/share/dotnet/sdk/8.0.419/trustedroots/codesignctl.pem'.
+info : X.509 certificate chain validation will use the fallback certificate bundle at '/usr/share/dotnet/sdk/8.0.419/trustedroots/timestampctl.pem'.
+info : Adding PackageReference for package 'CsvHelper' into project 'src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/index.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/index.json 287ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/0.12.0/2.13.4.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/0.12.0/2.13.4.json 92ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/2.13.5/9.0.0.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/2.13.5/9.0.0.json 69ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/9.0.1/21.1.0.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/9.0.1/21.1.0.json 72ms
+info :   GET https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/21.1.1/33.1.0.json
+info :   OK https://api.nuget.org/v3/registration5-gz-semver2/csvhelper/page/21.1.1/33.1.0.json 72ms
+info : Restoring packages for /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj...
+info :   GET https://api.nuget.org/v3-flatcontainer/csvhelper/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/csvhelper/index.json 127ms
+info :   GET https://api.nuget.org/v3-flatcontainer/csvhelper/33.1.0/csvhelper.33.1.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/csvhelper/33.1.0/csvhelper.33.1.0.nupkg 19ms
+info : Installed CsvHelper 33.1.0 from https://api.nuget.org/v3/index.json to /root/.nuget/packages/csvhelper/33.1.0 with content hash kqfTOZGrn7NarNeXgjh86JcpTHUoeQDMB8t9NVa/ZtlSYiV1rxfRnQ49WaJsob4AiGrbK0XDzpyKkBwai4F8eg==.
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.03.21.05.47.09/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.03.21.05.47.09/2026.03.22.17.47.12/vulnerability.update.json
+info : Package 'CsvHelper' is compatible with all the specified frameworks in project 'src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info : PackageReference for package 'CsvHelper' version '33.1.0' added to file '/workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj'.
+info : Writing assets file to disk. Path: /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/obj/project.assets.json
+log  : Restored /workspace/BlobToSharePointMigrator/src/BlobToSharePointMigrator.Core/BlobToSharePointMigrator.Core.csproj (in 474 ms).
+Core packages done

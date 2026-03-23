@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B4E05FF6-1F49-46A4-9E15-2E73EE9BAF7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlobToSharePointMigrator.Worker", "src\BlobToSharePointMigrator.Worker\BlobToSharePointMigrator.Worker.csproj", "{AC1D0CC6-8931-4887-8BC3-3DC7D24D9D07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlobToSharePointMigrator.Core", "src\BlobToSharePointMigrator.Core\BlobToSharePointMigrator.Core.csproj", "{628EC2C0-754F-474F-8254-03B8EF5704CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlobToSharePointMigrator.Infrastructure", "src\BlobToSharePointMigrator.Infrastructure\BlobToSharePointMigrator.Infrastructure.csproj", "{0137F21D-6D51-479F-A4AD-3C2C3AB5B0FC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC1D0CC6-8931-4887-8BC3-3DC7D24D9D07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC1D0CC6-8931-4887-8BC3-3DC7D24D9D07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC1D0CC6-8931-4887-8BC3-3DC7D24D9D07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC1D0CC6-8931-4887-8BC3-3DC7D24D9D07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{628EC2C0-754F-474F-8254-03B8EF5704CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{628EC2C0-754F-474F-8254-03B8EF5704CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{628EC2C0-754F-474F-8254-03B8EF5704CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{628EC2C0-754F-474F-8254-03B8EF5704CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0137F21D-6D51-479F-A4AD-3C2C3AB5B0FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0137F21D-6D51-479F-A4AD-3C2C3AB5B0FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0137F21D-6D51-479F-A4AD-3C2C3AB5B0FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0137F21D-6D51-479F-A4AD-3C2C3AB5B0FC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AC1D0CC6-8931-4887-8BC3-3DC7D24D9D07} = {B4E05FF6-1F49-46A4-9E15-2E73EE9BAF7E}
+		{628EC2C0-754F-474F-8254-03B8EF5704CB} = {B4E05FF6-1F49-46A4-9E15-2E73EE9BAF7E}
+		{0137F21D-6D51-479F-A4AD-3C2C3AB5B0FC} = {B4E05FF6-1F49-46A4-9E15-2E73EE9BAF7E}
+	EndGlobalSection
+EndGlobal
